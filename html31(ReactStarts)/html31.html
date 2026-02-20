@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="count">
+        0
+    </div>
+    <button id="btn">Click Me</button>
+    <button id="reset">Reset</button>
+    <script>
+        document.getElementById("btn").addEventListener("click",()=>{
+            let x=parseInt(document.getElementById("count").innerHTML);
+            document.getElementById("count").innerHTML=x+1;
+        })
+        document.getElementById("reset").addEventListener("click",()=>{
+            
+            document.getElementById("count").innerHTML=0;
+        })
+    </script>
+</body>
+</html>
